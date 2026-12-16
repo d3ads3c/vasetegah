@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="120" y1="0" x2="1090" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0E7DC"/>
+      <stop offset="1" stop-color="#D6DAD1"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="295" y1="310" x2="548" y2="692" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9F5EC"/>
+      <stop offset="1" stop-color="#D8D2C7"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="665" y1="330" x2="966" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#50676A"/>
+      <stop offset="1" stop-color="#283B3D"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h1200v720H0z"/>
+  <path fill="#E5D3C0" d="M0 0h361v412H0z" opacity=".55"/>
+  <path stroke="#C9C4B9" stroke-width="3" d="M0 410h1200"/>
+  <path fill="#B2C4B3" d="M1010 0h190v410h-190z" opacity=".5"/>
+  <path fill="#D6B394" d="M111 139c0-63 51-114 114-114h73v227H111v-113Z" opacity=".55"/>
+  <path fill="#E8C9A6" d="M837 168c0-67 54-121 121-121h52v242H837V168Z" opacity=".75"/>
+  <path fill="#B4C7B5" d="M70 411h1057l73 309H0l70-309Z"/>
+  <ellipse cx="588" cy="667" fill="#746455" opacity=".18" rx="475" ry="33"/>
+  <path fill="#B98562" d="M338 247c0-82 57-145 131-145 78 0 133 63 133 145 0 77-48 141-132 141-83 0-132-64-132-141Z"/>
+  <path fill="#342B27" d="M338 241c-10-87 48-168 135-168 79 0 135 60 136 148-24-20-42-49-50-80-41 47-112 73-221 79Z"/>
+  <path fill="#342B27" d="M342 188c-20 23-25 64-12 103-24-17-40-45-39-79 0-42 21-70 53-84l-2 60Zm239-8c22 18 37 50 31 88 23-19 34-51 26-81-7-31-28-53-57-61v54Z"/>
+  <path fill="#D69C76" d="M384 254c0-14 10-25 22-25s22 11 22 25-10 25-22 25-22-11-22-25Zm111 0c0-14 10-25 22-25s22 11 22 25-10 25-22 25-22-11-22-25Z"/>
+  <path fill="#292827" d="M400 256h13v7h-13zm110 0h13v7h-13z"/>
+  <path stroke="#9D5D4C" stroke-linecap="round" stroke-width="5" d="M438 304c14 12 35 12 49 0"/>
+  <path fill="#D69C76" d="M425 344h85v63h-85z"/>
+  <path fill="url(#shirt)" d="M310 394c44-36 85-48 158-48 77 0 120 18 162 56l91 318H198l112-326Z"/>
+  <path fill="#E6E0D5" d="m429 364 37 52 35-52 43 23-78 133-78-135 41-21Z"/>
+  <path fill="#202626" d="M567 406c-15-36-44-64-84-83 30-7 76 8 103 45l-19 38Z"/>
+  <path fill="#D49B75" d="M666 273c0-77 49-137 121-137s121 60 121 137-49 138-121 138-121-61-121-138Z"/>
+  <path fill="#3E3430" d="M664 266c-2-83 49-151 127-151 74 0 123 55 124 142-32-12-58-38-71-75-29 36-79 61-180 65Z"/>
+  <path fill="#3E3430" d="M680 197c-24 28-29 77-14 112-27-20-41-53-35-87 7-41 31-69 69-80l-20 55Z"/>
+  <path fill="#D49B75" d="M701 279c0-13 9-23 20-23s20 10 20 23-9 23-20 23-20-10-20-23Zm104 0c0-13 9-23 20-23s20 10 20 23-9 23-20 23-20-10-20-23Z"/>
+  <path fill="#292827" d="M714 281h13v7h-13zm104 0h13v7h-13z"/>
+  <path stroke="#9E5E4E" stroke-linecap="round" stroke-width="5" d="M752 325c13 11 31 11 44 0"/>
+  <path fill="#D49B75" d="M739 392h85v67h-85z"/>
+  <path fill="url(#jacket)" d="M642 438c34-34 75-49 139-49 68 0 111 19 145 53l92 274H531l111-278Z"/>
+  <path fill="#E7E1D4" d="m736 404 45 63 46-63 45 29-91 110-91-111 46-28Z"/>
+  <path fill="#F5AA79" d="m572 544 258-119 157 128-265 167-150-176Z"/>
+  <path fill="#222827" d="m607 541 222-99 124 105-228 143-118-149Z"/>
+  <path fill="#222827" d="M552 575c-13 0-24 11-24 24v45c0 13 11 24 24 24h48V575h-48Z"/>
+  <path fill="#A9C6AE" d="M605 550h227c13 0 24 11 24 24v82c0 13-11 24-24 24H605c-13 0-24-11-24-24v-82c0-13 11-24 24-24Z" stroke="#E9E7DB" stroke-width="7"/>
+  <path stroke="#E9E7DB" stroke-linecap="round" stroke-width="5" d="M637 588h78m-78 19h117m-117 19h54"/>
+  <circle cx="805" cy="589" r="13" fill="#F8B77E"/>
+  <path fill="#A2674D" d="M250 396c-19 1-37 16-40 37-2 18 10 35 29 40l109 30 18-68-116-39Z"/>
+  <path fill="#D69C76" d="M340 443c12-17 35-22 52-11l51 33-28 48-70-31c-17-8-18-24-5-39Z"/>
+  <path fill="#E8B98D" d="M886 434c15-19 42-24 62-10l87 58-38 57-101-51c-22-11-25-35-10-54Z"/>
+</svg>

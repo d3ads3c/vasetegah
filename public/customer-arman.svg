@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="0" x2="220" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D1D8D1"/>
+      <stop offset="1" stop-color="#A9BCB3"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="55" y1="177" x2="192" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#465D60"/>
+      <stop offset="1" stop-color="#26383B"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h240v280H0z"/>
+  <circle cx="23" cy="50" r="51" fill="#F4E4D2" opacity=".55"/>
+  <path fill="#352E2B" d="M48 115c0-61 30-92 73-92 50 0 77 38 77 96v48H48v-52Z"/>
+  <path fill="#C68F6D" d="M65 112c0-43 22-74 57-74 36 0 58 31 58 74v37c0 44-23 72-58 72-34 0-57-28-57-72v-37Z"/>
+  <path fill="#352E2B" d="M57 89c1-49 27-77 68-77 39 0 66 25 72 69-30-10-47-24-63-45-18 25-42 41-77 53Z"/>
+  <path fill="#352E2B" d="M67 71c-20 21-26 48-17 79-19-17-27-39-22-62 4-21 17-39 39-52v35Z"/>
+  <path fill="#C68F6D" d="M75 122c0-10 7-18 16-18s16 8 16 18-7 18-16 18-16-8-16-18Zm69 0c0-10 7-18 16-18s16 8 16 18-7 18-16 18-16-8-16-18Z"/>
+  <path fill="#302A28" d="M84 123h11v5H84zm69 0h11v5h-11z"/>
+  <path stroke="#884D43" stroke-linecap="round" stroke-width="4" d="M104 158c11 8 23 8 35 0"/>
+  <path fill="#C68F6D" d="M98 193h50v36H98z"/>
+  <path fill="url(#coat)" d="M65 214c16-16 33-24 58-24s43 8 58 24l42 66H20l45-66Z"/>
+  <path fill="#E8E2D6" d="m100 198 24 36 24-36 19 13-43 67-43-67 19-13Z"/>
+</svg>
